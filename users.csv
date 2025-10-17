@@ -1,0 +1,4 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender,profile.linkedin,extra.note
+Rohit,Prasad,35,"A-563 Rakshak Society","New Pune Road",Pune,Maharashtra,male,https://linkedin.com/in/rohit-prasad,"prefers email"
+Anita,Sharma,19,"12, Park View Apt","Sector 5",Mumbai,Maharashtra,female,https://linkedin.com/in/anita-sharma,"sms only"
+Rahul,Verma,62,"44 Lake Road","",Kolkata,West Bengal,male,,""

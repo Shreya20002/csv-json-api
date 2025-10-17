@@ -1,0 +1,35 @@
+{
+  "name": "csv-json-api",
+  "version": "1.0.0",
+  "description": "A Node.js API to convert CSV to JSON and upload data to PostgreSQL",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "postgresql",
+    "csv",
+    "json",
+    "api",
+    "converter"
+  ],
+  "author": "shreya kapoor",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
